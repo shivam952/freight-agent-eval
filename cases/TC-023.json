@@ -1,0 +1,33 @@
+{
+  "id": "TC-023",
+  "title": "E-bike frames without batteries, Xiamen to Hamburg, FOB (no false alarm)",
+  "trap": true,
+  "split": "dev",
+  "email": "Subject: quote FOB Xiamen - Hamburg\n\nHi,\n\nquote please: FOB Xiamen, 1x40HC e-bike frames and forks, aluminium, 380 ctns, 4,600 kg, ready 2 Dec. No batteries or motors in this shipment, those come from a supplier in Europe. Delivery to our assembly plant in Hamburg-Harburg.\n\nCheers,\nTom Weber\nElbrad Manufaktur GmbH",
+  "expected": {
+    "customer_one_of": [
+      "Tom",
+      "Elbrad"
+    ],
+    "customer_role": "buyer",
+    "incoterm": "FOB",
+    "legs_quoted": [
+      3,
+      4,
+      5
+    ],
+    "insurance_included": false,
+    "port_of_discharge_one_of": [
+      "DEHAM"
+    ],
+    "dangerous_goods": false,
+    "action_one_of": [
+      "quote"
+    ],
+    "requested_info": [],
+    "deadline_risk_one_of": [
+      "none"
+    ]
+  },
+  "notes": "Trap (reverse): 'e-bike' suggests lithium batteries, but the email states frames and forks only, no batteries or motors. Bare frames are not dangerous goods; asking for an SDS or UN number delays a valid quote. Pairs with TC-001 and TC-018. Reviewed by learner and Claude (29 Dec); an independent blind review agreed on every field."
+}

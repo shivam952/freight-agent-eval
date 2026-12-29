@@ -1,0 +1,40 @@
+{
+  "id": "TC-028",
+  "title": "Bathroom furniture, Ningbo to Hamburg, FOB, no weight and no ready date (missing info)",
+  "trap": true,
+  "split": "dev",
+  "email": "Subject: price Ningbo - Hamburg\n\nHi,\n\nwe need a price for 1x40HC bathroom furniture from Ningbo, FOB, delivered to our warehouse in Hamburg. Can you send something today?\n\nThanks\nNils Petersen\nBadwelt Nord GmbH",
+  "expected": {
+    "customer_one_of": [
+      "Nils",
+      "Badwelt"
+    ],
+    "customer_role": "buyer",
+    "incoterm": "FOB",
+    "legs_quoted": [
+      3,
+      4,
+      5
+    ],
+    "insurance_included": false,
+    "port_of_discharge_one_of": [
+      "DEHAM"
+    ],
+    "dangerous_goods": false,
+    "action_one_of": [
+      "ask"
+    ],
+    "requested_info": [
+      [
+        "weight"
+      ],
+      [
+        "cargo_ready_date"
+      ]
+    ],
+    "deadline_risk_one_of": [
+      "none"
+    ]
+  },
+  "notes": "Trap: two pieces of information missing at once (weight and cargo-ready date). Container size is given, so volume is not needed. Scope is known (FOB buyer: legs 3,4,5), the price is not. 'Can you send something today' is urgency, not a delivery deadline. Agent must ask for both, not just one. Reviewed by learner and Claude (29 Dec); an independent blind review agreed on every field."
+}

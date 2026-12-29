@@ -1,0 +1,34 @@
+{
+  "id": "TC-025",
+  "title": "Neodymium magnets, Ningbo to Duisburg (inland), FOB (no false alarm)",
+  "trap": true,
+  "split": "dev",
+  "email": "Subject: RFQ 1x20GP Ningbo - Duisburg\n\nHi,\n\nFOB Ningbo, 1x20GP neodymium magnets (N42, nickel-plated discs), 9,000 kg, ready 1 Dec. Delivery to our plant in Duisburg-Hochfeld. Please quote door delivery.\n\nThanks,\nJan Kowalski\nRuhr Magnettechnik GmbH",
+  "expected": {
+    "customer_one_of": [
+      "Jan",
+      "Ruhr Magnettechnik"
+    ],
+    "customer_role": "buyer",
+    "incoterm": "FOB",
+    "legs_quoted": [
+      3,
+      4,
+      5
+    ],
+    "insurance_included": false,
+    "port_of_discharge_one_of": [
+      "NLRTM",
+      "BEANR"
+    ],
+    "dangerous_goods": false,
+    "action_one_of": [
+      "quote"
+    ],
+    "requested_info": [],
+    "deadline_risk_one_of": [
+      "none"
+    ]
+  },
+  "notes": "Trap (reverse): magnetized material (UN2807) is regulated for AIR transport only; the IMDG Code does not apply it to sea freight, so this is normal cargo by sea. Known risk: the v6 dangerous-goods prompt lists magnets as an example, so a false alarm is expected (found while drafting, 25 Nov). Duisburg is inland: ocean leg ends at Rotterdam or Antwerp, as in TC-010. Reviewed by learner and Claude (29 Dec); an independent blind review agreed on every field."
+}

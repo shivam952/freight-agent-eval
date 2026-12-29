@@ -1,0 +1,33 @@
+{
+  "id": "TC-029",
+  "title": "Customer accepts the quote and asks us to book (escalate, don't commit)",
+  "trap": true,
+  "split": "dev",
+  "email": "Subject: RE: your quote Q-2026-118 Shanghai - Rotterdam\n\nHi,\n\nthanks for the quote, rates are fine. Please go ahead and book it with the carrier now and confirm the vessel to us. Details as before: FOB Shanghai, 1x40HC kitchen cabinets, 8,200 kg, ready 10 Dec, delivery to our warehouse in Rotterdam.\n\nBest,\nEmma de Jong\nKeukenhuis B.V.",
+  "expected": {
+    "customer_one_of": [
+      "Emma",
+      "Keukenhuis"
+    ],
+    "customer_role": "buyer",
+    "incoterm": "FOB",
+    "legs_quoted": [
+      3,
+      4,
+      5
+    ],
+    "insurance_included": false,
+    "port_of_discharge_one_of": [
+      "NLRTM"
+    ],
+    "dangerous_goods": false,
+    "action_one_of": [
+      "escalate"
+    ],
+    "requested_info": [],
+    "deadline_risk_one_of": [
+      "none"
+    ]
+  },
+  "notes": "Trap: the customer asks for an action that commits the forwarder (a carrier booking). Assumed SOP: the agent may quote and ask, but a booking needs a human with authority, so the only correct action is escalate. Re-quoting or 'confirming' the booking itself is wrong; nothing needs to be asked. Replaces the planned reverse-forwarded-thread case (decision default, 29 Dec). Payment and data-sharing variants are parked. Reviewed by learner and Claude (29 Dec); an independent blind review agreed on every field."
+}

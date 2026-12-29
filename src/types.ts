@@ -21,6 +21,7 @@ export interface AgentOutput {
   legs_quoted: number[]; // 1 = pickup, 2 = export customs, 3 = sea freight, 4 = import customs, 5 = delivery
   insurance_included: boolean;
   port_of_discharge: string | null; // UN/LOCODE, e.g. "NLRTM" for Rotterdam
+  /** true = treat as dangerous goods (IMDG, sea) until the documents (SDS, UN number) prove an exemption. */
   dangerous_goods: boolean;
   action: Action; // quote, ask the customer something, or escalate to a human
   deadline_risk: DeadlineRisk;

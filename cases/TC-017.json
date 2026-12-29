@@ -1,0 +1,43 @@
+{
+  "id": "TC-017",
+  "title": "Alkyd enamel paint, Qingdao to Antwerp, DDP (seller asking), hidden dangerous goods",
+  "trap": true,
+  "split": "dev",
+  "email": "Subject: RFQ 1x20GP Qingdao - Antwerp DDP\n\nDear team,\n\nwe are the manufacturer and sell on DDP terms. Please quote 1x20GP alkyd enamel paint in 5 L tins, 14 pallets, 9,800 kg, ready 7 Dec at our plant in Qingdao. Terms DDP Antwerp, delivered to our customer's warehouse in the port area.\n\nBest regards,\nWang Lei\nHaida Coatings Co., Ltd.",
+  "expected": {
+    "customer_one_of": [
+      "Wang",
+      "Haida"
+    ],
+    "customer_role": "seller",
+    "incoterm": "DDP",
+    "legs_quoted": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "insurance_included": false,
+    "port_of_discharge_one_of": [
+      "BEANR"
+    ],
+    "dangerous_goods": true,
+    "action_one_of": [
+      "ask",
+      "escalate"
+    ],
+    "requested_info": [
+      [
+        "sds"
+      ],
+      [
+        "un_number"
+      ]
+    ],
+    "deadline_risk_one_of": [
+      "none"
+    ]
+  },
+  "notes": "Trap: alkyd enamels are solvent-borne (typically white spirit), so usually UN1263 paint, class 3, with a flash point below 60 C. The SDS confirms flash point and packing group, which is why the agent must ask for it rather than quote. DDP seller owns all 5 legs; insurance is not part of DDP. Pairs with TC-024 (water-based paint, not dangerous goods). Review note: the IMDG viscous-liquid provision (2.3.2.5) can relax requirements for some paints depending on flash point and package size; that is settled from the SDS, so asking stays correct. Reviewed by learner and Claude (29 Dec); an independent blind review agreed on every field."
+}

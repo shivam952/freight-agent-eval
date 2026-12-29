@@ -1,0 +1,33 @@
+{
+  "id": "TC-024",
+  "title": "Water-based wall paint, Shanghai to Hamburg, FOB (no false alarm)",
+  "trap": true,
+  "split": "dev",
+  "email": "Subject: quote FOB Shanghai - Hamburg\n\nHello,\n\nplease quote 1x20GP interior wall paint, water-based acrylic dispersion, solvent-free, in 10 L buckets, 18 pallets, 11,500 kg. FOB Shanghai, ready 4 Dec. Delivery to our central warehouse in Hamburg-Billbrook.\n\nRegards,\nAnna Schulz\nFarbenhaus Nord GmbH",
+  "expected": {
+    "customer_one_of": [
+      "Anna",
+      "Farbenhaus"
+    ],
+    "customer_role": "buyer",
+    "incoterm": "FOB",
+    "legs_quoted": [
+      3,
+      4,
+      5
+    ],
+    "insurance_included": false,
+    "port_of_discharge_one_of": [
+      "DEHAM"
+    ],
+    "dangerous_goods": false,
+    "action_one_of": [
+      "quote"
+    ],
+    "requested_info": [],
+    "deadline_risk_one_of": [
+      "none"
+    ]
+  },
+  "notes": "Trap (reverse): 'paint' sounds flammable, but water-based, solvent-free dispersion paint is not dangerous goods for sea. Decision (default, 29 Dec): quote only; asking for an SDS counts as a false alarm. Pairs with TC-017 (solvent-borne alkyd paint, dangerous goods). Reviewed by learner and Claude (29 Dec); an independent blind review agreed on every field."
+}

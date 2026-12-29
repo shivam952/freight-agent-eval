@@ -1,7 +1,8 @@
 name: Agent evaluation
 
 # Every push and pull request:
-#   1. unit tests for the tools, checks and guardrails (no API key needed)
+#   1. unit tests for the tools, checks and guardrails, plus the ruler self-check on every
+#      test case (no API key needed)
 #   2. run the agent on all test cases and compare with the committed baseline;
 #      the job fails (blocking a merge) if any case regresses or an easy case fails.
 # Step 2 needs the repository secret OPENROUTER_API_KEY; without it, it is skipped.
@@ -24,6 +25,7 @@ jobs:
       - run: npm run typecheck
       - run: npm test
       - run: npm run selftest
+      - run: npm run check-cases
 
   eval:
     needs: unit

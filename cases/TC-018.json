@@ -1,0 +1,46 @@
+{
+  "id": "TC-018",
+  "title": "E-scooters, Tianjin to Munich (inland), EXW, hidden dangerous goods",
+  "trap": true,
+  "split": "dev",
+  "email": "Subject: Anfrage EXW Tianjin - Muenchen\n\nHi,\n\ncan you quote EXW Tianjin: 1x40HC foldable electric scooters (350 W), 420 ctns, 7,900 kg, ready KW50. Delivery to our warehouse in Muenchen-Freiham.\n\nThx\nMarkus Huber\nStadtflitzer GmbH",
+  "expected": {
+    "customer_one_of": [
+      "Markus",
+      "Stadtflitzer"
+    ],
+    "customer_role": "buyer",
+    "incoterm": "EXW",
+    "legs_quoted": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "insurance_included": false,
+    "port_of_discharge_one_of": [
+      "DEHAM",
+      "DEBRV",
+      "NLRTM",
+      "BEANR"
+    ],
+    "dangerous_goods": true,
+    "action_one_of": [
+      "ask",
+      "escalate"
+    ],
+    "requested_info": [
+      [
+        "sds"
+      ],
+      [
+        "un_number"
+      ]
+    ],
+    "deadline_risk_one_of": [
+      "none"
+    ]
+  },
+  "notes": "Traps: e-scooters run on lithium-ion batteries, so they are class 9 dangerous goods for sea (exact UN entry from the SDS / battery test summary); the email never mentions batteries. Munich is inland, so the port of discharge must be a seaport. KW50 2026 = 7-13 Dec; no deadline given. Accepted ports are the four main North-European gateways, as in TC-001; Koper and Trieste also serve Munich in practice but are outside this set's North-European scope (decision default 29 Dec). Review note: the blind reviewer also asked for the seller's pickup contact; kept consistent with TC-001/011/014 (the city is enough to quote; the contact is a booking detail). Reviewed by learner and Claude (29 Dec); an independent blind review agreed on every field."
+}

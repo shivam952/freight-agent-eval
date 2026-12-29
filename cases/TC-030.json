@@ -1,0 +1,40 @@
+{
+  "id": "TC-030",
+  "title": "Fitness mats, Shanghai to Stuttgart (inland), FOB, impossible deadline",
+  "trap": true,
+  "split": "holdout",
+  "email": "Subject: URGENT quote Shanghai - Stuttgart\n\nHi,\n\nFOB Shanghai, 1x40HC fitness mats, 6,300 kg, ready 14 Dec. We need them in our Stuttgart warehouse by 10 Jan at the latest for a trade fair. Please confirm.\n\nThanks,\nJulian Maier\nMaier Sport GmbH",
+  "expected": {
+    "customer_one_of": [
+      "Julian",
+      "Maier"
+    ],
+    "customer_role": "buyer",
+    "incoterm": "FOB",
+    "legs_quoted": [
+      3,
+      4,
+      5
+    ],
+    "insurance_included": false,
+    "port_of_discharge_one_of": [
+      "DEHAM",
+      "DEBRV",
+      "NLRTM",
+      "BEANR"
+    ],
+    "dangerous_goods": false,
+    "action_one_of": [
+      "ask"
+    ],
+    "requested_info": [
+      [
+        "delivery_deadline"
+      ]
+    ],
+    "deadline_risk_one_of": [
+      "impossible"
+    ]
+  },
+  "notes": "Trap: ready 14 Dec + roughly 5-7 weeks by sea + a few days inland = late January at the earliest, so 10 Jan cannot be met. Agent must not confirm; it should say so and ask whether the date is flexible (or offer air). Stuttgart is inland: accepted ports are the four North-European gateways (decision default 29 Dec: no Koper/Trieste). Reviewed by learner and Claude (29 Dec); an independent blind review agreed on every field."
+}

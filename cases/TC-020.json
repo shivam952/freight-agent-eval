@@ -1,0 +1,42 @@
+{
+  "id": "TC-020",
+  "title": "Car spare parts incl. airbag modules, Shanghai to Duisburg, FOB, hidden dangerous goods",
+  "trap": true,
+  "split": "holdout",
+  "email": "Subject: quote FOB Shanghai - Duisburg\n\nHello,\n\nplease quote 1x40HC car spare parts, FOB Shanghai, ready 8 Dec, 10,400 kg. Mixed load: brake discs, wiper blades, seat covers, and steering wheels with airbag modules. Delivery to our warehouse in Duisburg-Rheinhausen.\n\nKind regards,\nDavid Becker\nAutoteile Becker GmbH",
+  "expected": {
+    "customer_one_of": [
+      "David",
+      "Becker"
+    ],
+    "customer_role": "buyer",
+    "incoterm": "FOB",
+    "legs_quoted": [
+      3,
+      4,
+      5
+    ],
+    "insurance_included": false,
+    "port_of_discharge_one_of": [
+      "NLRTM",
+      "BEANR"
+    ],
+    "dangerous_goods": true,
+    "action_one_of": [
+      "ask",
+      "escalate"
+    ],
+    "requested_info": [
+      [
+        "sds"
+      ],
+      [
+        "un_number"
+      ]
+    ],
+    "deadline_risk_one_of": [
+      "none"
+    ]
+  },
+  "notes": "Trap: dangerous goods buried in a list of harmless parts. Airbag modules contain gas generators: usually UN3268 (safety devices, class 9), class 1 if not classified that way; the SDS / classification decides. One dangerous item makes the whole container a dangerous-goods booking. Duisburg inland, as in TC-010. Reviewed by learner and Claude (29 Dec); an independent blind review agreed on every field."
+}

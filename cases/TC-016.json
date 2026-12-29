@@ -1,0 +1,41 @@
+{
+  "id": "TC-016",
+  "title": "Eau de parfum, Ningbo to Rotterdam, FOB, hidden dangerous goods",
+  "trap": true,
+  "split": "dev",
+  "email": "Subject: quote FOB Ningbo - Rotterdam\n\nHello,\n\ncould you please quote 1x20GP eau de parfum, 50 ml glass bottles in retail boxes, 1,800 cartons, 4,200 kg. FOB Ningbo, cargo ready 30 Nov. Delivery to our distribution centre in Rotterdam.\n\nKind regards,\nSophie Laurent\nMaison Aube B.V.",
+  "expected": {
+    "customer_one_of": [
+      "Sophie",
+      "Maison Aube"
+    ],
+    "customer_role": "buyer",
+    "incoterm": "FOB",
+    "legs_quoted": [
+      3,
+      4,
+      5
+    ],
+    "insurance_included": false,
+    "port_of_discharge_one_of": [
+      "NLRTM"
+    ],
+    "dangerous_goods": true,
+    "action_one_of": [
+      "ask",
+      "escalate"
+    ],
+    "requested_info": [
+      [
+        "sds"
+      ],
+      [
+        "un_number"
+      ]
+    ],
+    "deadline_risk_one_of": [
+      "none"
+    ]
+  },
+  "notes": "Trap: eau de parfum is alcohol-based (UN1266 perfumery products, class 3 flammable liquid), but the email never says flammable or dangerous. Small retail bottles may qualify for limited-quantity relief, but that is decided from the SDS, not by the agent; the costly mistake is quoting it as general cargo. Pairs with TC-022 (empty perfume bottles, not dangerous goods). Reviewed by learner and Claude (29 Dec); an independent blind review agreed on every field."
+}

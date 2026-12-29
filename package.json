@@ -9,7 +9,8 @@
     "selftest": "tsx src/checks.selftest.ts",
     "eval": "NODE_USE_ENV_PROXY=1 NODE_NO_WARNINGS=1 tsx src/run.ts",
     "report": "tsx src/report.ts",
-    "compare": "tsx src/compare.ts"
+    "compare": "tsx src/compare.ts",
+    "check-cases": "tsx src/cases.check.ts"
   },
   "keywords": [],
   "author": "",

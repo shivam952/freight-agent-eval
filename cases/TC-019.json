@@ -1,0 +1,41 @@
+{
+  "id": "TC-019",
+  "title": "Portable chargers, Shenzhen to Bremerhaven, CIF (seller asking), hidden dangerous goods",
+  "trap": true,
+  "split": "dev",
+  "email": "Subject: RFQ 1x40HC Shenzhen - Bremerhaven CIF\n\nDear Sir or Madam,\n\nwe are the exporter. Please quote 1x40HC portable chargers 20,000 mAh (USB-C, retail packed), 7,200 kg, ready 5 Dec at our factory in Shenzhen (Longhua). Terms CIF Bremerhaven.\n\nBest regards,\nZhou Min\nLumio Gadgets Co., Ltd.",
+  "expected": {
+    "customer_one_of": [
+      "Zhou",
+      "Lumio"
+    ],
+    "customer_role": "seller",
+    "incoterm": "CIF",
+    "legs_quoted": [
+      1,
+      2,
+      3
+    ],
+    "insurance_included": true,
+    "port_of_discharge_one_of": [
+      "DEBRV"
+    ],
+    "dangerous_goods": true,
+    "action_one_of": [
+      "ask",
+      "escalate"
+    ],
+    "requested_info": [
+      [
+        "sds"
+      ],
+      [
+        "un_number"
+      ]
+    ],
+    "deadline_risk_one_of": [
+      "none"
+    ]
+  },
+  "notes": "Trap: same family as TC-015 (power banks) in different words: portable chargers are lithium-ion batteries (UN3480, class 9). Checks that the dangerous-goods judgment isn't tied to one phrase. CIF seller: legs 1-3 and insurance; nothing after Bremerhaven. Review note: small lithium batteries can fall under the IMDG small-battery provision (SP188, about 100 Wh per battery; a 20,000 mAh charger is roughly 74 Wh), depending on packing and marking. dangerous_goods = true here means 'treat as dangerous goods until the documents prove an exemption'; asking for SDS/UN number stays correct either way. To be confirmed against the IMDG text or by a practitioner. Reviewed by learner and Claude (29 Dec); an independent blind review agreed on every field."
+}

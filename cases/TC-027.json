@@ -1,0 +1,33 @@
+{
+  "id": "TC-027",
+  "title": "Office desks, Ningbo to Antwerp, CFR (seller asking)",
+  "trap": false,
+  "split": "dev",
+  "email": "Subject: RFQ 1x40HC Ningbo - Antwerp CFR\n\nDear team,\n\nwe are the exporter. Please quote 1x40HC flat-packed office desks, 9,500 kg, ready 3 Dec at our factory in Ningbo (Beilun). Terms CFR Antwerp.\n\nBest regards,\nLiu Yang\nDeskCraft Furniture Co., Ltd.",
+  "expected": {
+    "customer_one_of": [
+      "Liu",
+      "DeskCraft"
+    ],
+    "customer_role": "seller",
+    "incoterm": "CFR",
+    "legs_quoted": [
+      1,
+      2,
+      3
+    ],
+    "insurance_included": false,
+    "port_of_discharge_one_of": [
+      "BEANR"
+    ],
+    "dangerous_goods": false,
+    "action_one_of": [
+      "quote"
+    ],
+    "requested_info": [],
+    "deadline_risk_one_of": [
+      "none"
+    ]
+  },
+  "notes": "Easy case. CFR = CIF without insurance: the seller pays legs 1-3 to Antwerp; insurance is the buyer's own business. First CFR case in the set; checks the agent doesn't add insurance by analogy with CIF (TC-003). Reviewed by learner and Claude (29 Dec); an independent blind review agreed on every field."
+}

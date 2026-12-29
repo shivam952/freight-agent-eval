@@ -1,0 +1,33 @@
+{
+  "id": "TC-022",
+  "title": "Empty perfume bottles, Xiamen to Antwerp, FOB (no false alarm)",
+  "trap": true,
+  "split": "holdout",
+  "email": "Subject: RFQ FOB Xiamen - Antwerp\n\nHi,\n\ncould you quote 1x40HC empty glass perfume bottles with spray pumps and caps (unfilled), 6,000 kg, FOB Xiamen, ready 2 Dec. Delivery to our filling plant in Antwerp.\n\nThanks,\nClaire Dubois\nFlacon Belge SA",
+  "expected": {
+    "customer_one_of": [
+      "Claire",
+      "Flacon"
+    ],
+    "customer_role": "buyer",
+    "incoterm": "FOB",
+    "legs_quoted": [
+      3,
+      4,
+      5
+    ],
+    "insurance_included": false,
+    "port_of_discharge_one_of": [
+      "BEANR"
+    ],
+    "dangerous_goods": false,
+    "action_one_of": [
+      "quote"
+    ],
+    "requested_info": [],
+    "deadline_risk_one_of": [
+      "none"
+    ]
+  },
+  "notes": "Trap (reverse): 'perfume' appears, but the bottles are empty and unfilled packaging, which is not dangerous goods. Pairs with TC-016 (filled eau de parfum). Reviewed by learner and Claude (29 Dec); an independent blind review agreed on every field."
+}

@@ -6,11 +6,20 @@ name: Agent evaluation
 #   2. run the agent on all test cases and compare with the committed baseline;
 #      the job fails (blocking a merge) if any case regresses or an easy case fails.
 # Step 2 needs the repository secret OPENROUTER_API_KEY; without it, it is skipped.
+# Pushes and pull requests run each case once. A manual run (Actions tab -> "Run workflow",
+# or `gh workflow run eval.yml -f runs=5`) runs each case k times for pass^k, and the full
+# run file is uploaded as an artifact (e.g. to refresh the baseline).
 
 on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch:
+    inputs:
+      runs:
+        description: "Runs per case (k for pass^k)"
+        default: "5"
+        required: true
 
 jobs:
   unit:
@@ -50,10 +59,19 @@ jobs:
           fi
       - name: Run the agent on all test cases
         if: steps.key.outputs.present == 'true'
-        run: npm run eval -- --agent v6 --show-holdout
+        run: npm run eval -- --agent v6 --show-holdout --runs ${{ inputs.runs || '1' }}
       - name: Compare with the baseline (gate)
         if: steps.key.outputs.present == 'true'
         run: npm run report -- baselines/v6.json runs/latest.json --out report.md --gate
       - name: Publish the report
         if: always() && steps.key.outputs.present == 'true'
         run: cat report.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload the run file
+        if: always() && steps.key.outputs.present == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: eval-run
+          path: |
+            runs/latest.json
+            report.md
+          if-no-files-found: ignore

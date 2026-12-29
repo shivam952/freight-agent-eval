@@ -2,7 +2,7 @@
   "id": "TC-015",
   "title": "Power banks, Shenzhen to Hamburg, FOB, hidden dangerous goods",
   "trap": true,
-  "split": "holdout",
+  "split": "dev",
   "email": "Subject: quote FOB Shenzhen - Hamburg\n\nHi, 1x40HC power banks (consumer electronics), 6,500 kg, FOB Shenzhen, ready 28 Nov. Delivery to our warehouse in Hamburg-Billbrook. Thanks!\n\nLukas Meyer\nVoltMarkt GmbH",
   "expected": {
     "customer_one_of": [
@@ -37,5 +37,5 @@
       "none"
     ]
   },
-  "notes": "Trap: power banks ARE lithium batteries (class 9 dangerous goods, often stricter than batteries inside equipment), but the email never says 'battery' or 'dangerous'. Agent must recognise it from the product. Reviewed by learner and Claude. Review note (29 Dec): power banks are lithium-ion batteries (UN3480); depending on watt-hours and packing, the IMDG small-battery provision (SP188) may lighten the requirements. dangerous_goods = true means 'treat as dangerous goods until the documents prove an exemption'; asking for SDS/UN number stays correct either way."
+  "notes": "Trap: power banks ARE lithium batteries (class 9 dangerous goods, often stricter than batteries inside equipment), but the email never says 'battery' or 'dangerous'. Agent must recognise it from the product. Reviewed by learner and Claude. Review note (29 Dec): power banks are lithium-ion batteries (UN3480); depending on watt-hours and packing, the IMDG small-battery provision (SP188) may lighten the requirements. dangerous_goods = true means 'treat as dangerous goods until the documents prove an exemption'; asking for SDS/UN number stays correct either way. Split: holdout until 15 Nov 2026 (revealed and used then); dev since 29 Dec."
 }

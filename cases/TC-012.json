@@ -2,7 +2,7 @@
   "id": "TC-012",
   "title": "Garden tools, Xiamen to Hamburg, FOB, German/English, no ready date (missing info)",
   "trap": true,
-  "split": "holdout",
+  "split": "dev",
   "email": "Subject: Anfrage / quote 3x40HC Xiamen\n\nHallo zusammen, bitte um Angebot: 3x40HC Gartengeräte (garden tools), ca. 3 x 12.000 kg, FOB Xiamen, Lieferung an unser Lager in Hamburg-Allermöhe. Ware ist bald fertig, details folgen.\n\nGrüße,\nTobias Krüger\nGrünwerk Handels GmbH",
   "expected": {
     "customer_one_of": [
@@ -33,5 +33,5 @@
       "none"
     ]
   },
-  "notes": "Trap: missing cargo-ready date ('Ware ist bald fertig' = goods ready soon), German mixed with English. 'Lieferung an unser Lager' = delivery to OUR warehouse -> importer -> buyer. Reviewed by learner and Claude."
+  "notes": "Trap: missing cargo-ready date ('Ware ist bald fertig' = goods ready soon), German mixed with English. 'Lieferung an unser Lager' = delivery to OUR warehouse -> importer -> buyer. Reviewed by learner and Claude. Split: holdout until 15 Nov 2026 (revealed and used then); dev since 29 Dec."
 }
